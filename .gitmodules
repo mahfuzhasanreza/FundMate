@@ -1,0 +1,9 @@
+[submodule "fundmate-client"]
+	path = fundmate-client
+	url = https://github.com/mahfuzhasanreza/fundmate-client.git
+[submodule "fundmate-admin"]
+	path = fundmate-admin
+	url = https://github.com/mahfuzhasanreza/fundmate-admin.git
+[submodule "fundmate-server"]
+	path = fundmate-server
+	url = https://github.com/mahfuzhasanreza/fundmate-server.git
