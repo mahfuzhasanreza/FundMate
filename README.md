@@ -16,13 +16,21 @@ This repository is the **umbrella monorepo** for the project. Each part lives in
 
 ## Repositories
 
-| Project | Description | Stack | Repository |
-| --- | --- | --- | --- |
-| 🌐 **Client** | Public web app for borrowers, lenders, campaign creators and donors | React · Vite · Tailwind · Firebase Auth · Socket.IO | [**fundmate-client →**](https://github.com/mahfuzhasanreza/fundmate-client) |
-| 🛠️ **Admin** | Dashboard for monitoring loans, agreements, campaigns and donations | React · Vite · Tailwind | [**fundmate-admin →**](https://github.com/mahfuzhasanreza/fundmate-admin) |
-| ⚙️ **Server** | REST and real-time API shared by both front ends | Node.js · Express · MongoDB · Socket.IO | [**fundmate-server →**](https://github.com/mahfuzhasanreza/fundmate-server) |
+| Project | Description | Stack | Live | Repository |
+| --- | --- | --- | --- | --- |
+| 🌐 **Client** | Public web app for borrowers, lenders, campaign creators and donors | React · Vite · Tailwind · Firebase Auth · Socket.IO | [yourfundmate.vercel.app](https://yourfundmate.vercel.app) | [**fundmate-client →**](https://github.com/mahfuzhasanreza/fundmate-client) |
+| 🛠️ **Admin** | Dashboard for monitoring loans, agreements, campaigns and donations | React · Vite · Tailwind | [fundmate-console.vercel.app](https://fundmate-console.vercel.app) | [**fundmate-admin →**](https://github.com/mahfuzhasanreza/fundmate-admin) |
+| ⚙️ **Server** | REST and real-time API shared by both front ends | Node.js · Express · MongoDB · Socket.IO | [fundmate-server-six.vercel.app](https://fundmate-server-six.vercel.app) | [**fundmate-server →**](https://github.com/mahfuzhasanreza/fundmate-server) |
 
-**Live API:** https://fundmate-server-six.vercel.app
+### 🚀 Live Demo
+
+| App | URL |
+| --- | --- |
+| Client | https://yourfundmate.vercel.app |
+| Admin panel | https://fundmate-console.vercel.app |
+| API | https://fundmate-server-six.vercel.app |
+
+> Both the client and the admin panel offer a **guest login**, so you can try them without creating an account.
 
 ---
 
@@ -37,7 +45,7 @@ flowchart LR
     end
 
     subgraph Frontends
-        C["fundmate-client<br/>React SPA<br/>(Firebase Hosting)"]
+        C["fundmate-client<br/>React SPA<br/>(Vercel)"]
         A["fundmate-admin<br/>React SPA<br/>(Vercel)"]
     end
 
